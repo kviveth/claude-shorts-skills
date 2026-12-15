@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+out/
+*.mp4
+*.wav
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json
